@@ -1,0 +1,19 @@
+{
+  "name": "alt-in-place",
+  "version": "0.2.0",
+  "description": "Review reused images across a publication for conflicting roles, missing link purposes and unmatched long descriptions.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "alt-in-place": "cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test",
+    "demo": "node cli.mjs --demo"
+  }
+}

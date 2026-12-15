@@ -1,0 +1,123 @@
+{
+  "title": "The chapter link opens the index",
+  "note": "Chapter now links to the index. Its missing alternative still needs review, but the wording from the Contents map link is no longer suggested.",
+  "input": {
+    "uses": [
+      {
+        "use": "Border",
+        "art": "Compass",
+        "location": "Cover",
+        "role": "decorative",
+        "alt": "",
+        "purpose": "",
+        "longId": ""
+      },
+      {
+        "use": "Contents",
+        "art": "Compass",
+        "location": "Contents",
+        "role": "link",
+        "alt": "Open the harbor map",
+        "purpose": "Open map",
+        "longId": ""
+      },
+      {
+        "use": "Chapter",
+        "art": "Compass",
+        "location": "Chapter 3",
+        "role": "link",
+        "alt": "",
+        "purpose": "Open index",
+        "longId": ""
+      },
+      {
+        "use": "Legend",
+        "art": "Compass",
+        "location": "Appendix",
+        "role": "complex",
+        "alt": "Wind directions",
+        "purpose": "Read key",
+        "longId": "L2"
+      },
+      {
+        "use": "Menu",
+        "art": "Compass",
+        "location": "Credits",
+        "role": "link",
+        "alt": "",
+        "purpose": "",
+        "longId": ""
+      }
+    ],
+    "descriptions": [
+      {
+        "longId": "L1",
+        "art": "Compass",
+        "text": "The arrow points north above the four bearings."
+      },
+      {
+        "longId": "L2",
+        "art": "Harbor",
+        "text": "The east pier is beside the ferry."
+      }
+    ]
+  },
+  "table": "occurrence",
+  "expected": [
+    {
+      "use": "Border",
+      "art": "Compass",
+      "location": "Cover",
+      "role": "decorative",
+      "alt": "",
+      "purpose": "",
+      "longId": "",
+      "status": "No rule flagged",
+      "candidate": ""
+    },
+    {
+      "use": "Contents",
+      "art": "Compass",
+      "location": "Contents",
+      "role": "link",
+      "alt": "Open the harbor map",
+      "purpose": "Open map",
+      "longId": "",
+      "status": "No rule flagged",
+      "candidate": ""
+    },
+    {
+      "use": "Chapter",
+      "art": "Compass",
+      "location": "Chapter 3",
+      "role": "link",
+      "alt": "",
+      "purpose": "Open index",
+      "longId": "",
+      "status": "Missing alternative",
+      "candidate": ""
+    },
+    {
+      "use": "Legend",
+      "art": "Compass",
+      "location": "Appendix",
+      "role": "complex",
+      "alt": "Wind directions",
+      "purpose": "Read key",
+      "longId": "L2",
+      "status": "Long description belongs to Harbor",
+      "candidate": ""
+    },
+    {
+      "use": "Menu",
+      "art": "Compass",
+      "location": "Credits",
+      "role": "link",
+      "alt": "",
+      "purpose": "",
+      "longId": "",
+      "status": "Missing alternative | Missing link purpose",
+      "candidate": ""
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Alt In Place",
+  "slug": "alt-in-place",
+  "job": "Review reused images across a publication for conflicting roles, missing link purposes and unmatched long descriptions.",
+  "category": "Creative production",
+  "color": "#874129",
+  "tint": "#fbe9da",
+  "story": "As an accessibility editor, you find a publisher’s compass logo in a decorative border, a link to the map and a diagram legend. Copying one description to all three would hide the link’s purpose. Use your illustration inventory to decide which occurrences need independent review.",
+  "tables": {
+    "uses": "Each unique use identifies shared art, location and role from decorative, informative, link or complex. Record alt text, intended purpose and optional longId. Blank alt means an empty alternative.",
+    "descriptions": "Each unique longId identifies one art item and its extended description in text."
+  },
+  "method": "Group occurrences by art and compare role and stated purpose. Flag text on decorative uses, empty alternatives elsewhere, absent link purposes and missing or mismatched long descriptions on complex uses. Suggest reuse only when role and nonempty purpose match and there is exactly one distinct existing alternative in that group.",
+  "handoff": "The art editor checks artwork for divergent roles. The occurrence table lists findings and possible wording for individual locations. Correct a purpose, then rerun to see whether a repeated image still qualifies for reuse.",
+  "limits": "This inventory cannot judge the quality of prose or detect context already communicated by nearby content. Inspect the finished reading experience.",
+  "checks": "A decorative occurrence with blank alt passes. A link without purpose needs review. A long description belonging to another image cannot satisfy a complex use.",
+  "pilot": "Have a screen reader user review a sample of repeated artwork. Compare missed context errors and unacceptable reuse suggestions with a manual audit.",
+  "review": {
+    "change": "Every populated long-description reference has its own occurrence row with the original identifier, location and artwork match.",
+    "guide": "Filter descriptionLinks by longId to find all affected occurrences. Use useRow to locate the source even when the name contains a pipe.",
+    "test": "A use named Chart | Legend stays on one row. A padded L1 reference stays separate from the valid L1 link.",
+    "limit": "Blank references are omitted from this reverse list. Review descriptionRepairs for complex images needing a new link."
+  },
+  "upgrade": {
+    "table": "descriptionRepairs",
+    "title": "Recover a missing long description",
+    "guide": "For a broken complex-image reference, inspect the preview of a sole same-art candidate. If several records match, compare them in descriptions. Check descriptionUse before editing any shared text.",
+    "example": "Legend points at L2 for Harbor. L1 is the only Compass candidate, and the reverse list shows the wrong-art use of L2.",
+    "change": "A long-description review proposes unique same-art candidates and traces matching, mismatched and unused records.",
+    "limit": "Matching artwork does not establish that the text fits the local purpose. An unused record may be needed in another edition."
+  },
+  "tip": "Check the spacing table if a reuse suggestion disappears. Extra spaces can separate artwork IDs or break a long description reference."
+}
